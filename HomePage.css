@@ -1,0 +1,52 @@
+.home-container {
+  text-align: center;
+  padding: 30px;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to bottom, #f5f7fa, #c3cfe2);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.home-header .logo {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #2d3436;
+}
+
+.tagline {
+  font-size: 1.2rem;
+  color: #636e72;
+  margin-top: 5px;
+}
+
+.home-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin: 30px auto;
+  max-width: 300px;
+}
+
+.home-btn {
+  background-color: #0984e3;
+  color: white;
+  padding: 14px;
+  border: none;
+  border-radius: 12px; /* same shape for all buttons */
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.home-btn:hover {
+  background-color: #74b9ff;
+  transform: scale(1.05);
+}
+
+.home-footer {
+  font-size: 0.9rem;
+  color: #2d3436;
+}
